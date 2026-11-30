@@ -37,5 +37,14 @@ SS AN DISINI ADALAH FOTO YANG TERPOTONG, JIKA INGIN SS LENGKAP (WEBNYA) DI FOLDE
 <img width="1175" height="833" alt="image" src="https://github.com/user-attachments/assets/53fa9211-1f62-4e58-9462-72b81d9f94c7" />
 
 #SS TEST POSTMAN
-<img width="1433" height="813" alt="Screenshot 2026-11-30 180342" src="https://github.com/user-attachments/assets/8641be82-97a0-499a-8091-74c3542d5582" />
+1. Test GET di Postman
+<img width="1436" height="892" alt="Screenshot 2026-11-30 181940" src="https://github.com/user-attachments/assets/916d52af-edfd-4575-bc45-6f524d2f3a00" />
+2. Test POST di Postman
+<img width="1427" height="732" alt="Screenshot 2026-11-30 181844" src="https://github.com/user-attachments/assets/78cd83af-ff8a-4d01-81e2-f659cf2f7000" />
+3. Test DELETE di Postman
+<img width="1428" height="892" alt="Screenshot 2026-11-30 181909" src="https://github.com/user-attachments/assets/49b0f1c2-1e36-41f6-bea8-d350f1f0e9f5" />
+4. Test PUT di Postman
+<img width="1432" height="876" alt="Screenshot 2026-11-30 182146" src="https://github.com/user-attachments/assets/72b86b3a-b055-492c-8e67-3455be7fbdfb" />
+5. Test PATCH di Postman
+<img width="1432" height="837" alt="Screenshot 2026-11-30 182158" src="https://github.com/user-attachments/assets/05cebbbf-ca4a-490b-86e9-d869b3ea4f4a" />
 
