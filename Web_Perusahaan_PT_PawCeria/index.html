@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Beranda - PawCeria | PT PawCeria Indonesia</title>
+  <link href="assets/vendor/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/css/style.css" rel="stylesheet">
+  <script src="assets/js/tema.js"></script>
+</head>
+<body class="d-flex flex-column min-vh-100 h-index">
+<header class="atas">
+  <div class="container d-flex justify-content-between align-items-center gap-2">
+    <a class="merek" href="index.html"><svg class="paw" viewBox="0 0 32 32" aria-hidden="true"><ellipse cx="16" cy="22" rx="8" ry="7"/><circle cx="6" cy="13" r="3.6"/><circle cx="12" cy="7" r="3.8"/><circle cx="20" cy="7" r="3.8"/><circle cx="26" cy="13" r="3.6"/></svg>PawCeria</a>
+    <div class="d-flex gap-2 align-items-center">
+      <button type="button" class="btn btn-garis btn-sm" id="btnTema" aria-label="Ubah tema">Gelap</button>
+      <div class="d-flex gap-2" id="navAkun"><a class="btn btn-garis btn-sm" href="login.html">Login</a><a class="btn btn-utama btn-sm" href="register.html">Daftar</a></div>
+    </div>
+  </div>
+</header>
+<main class="flex-grow-1">
+<section class="hero">
+  <div class="container"><div class="row align-items-center g-3">
+    <div class="col-lg-7">
+      <h1>PT PawCeria Indonesia</h1>
+      <p class="slogan">Rawat, sehat, dan ceria bersama.</p>
+      <p class="lead">Perusahaan petcare yang menyediakan produk, layanan kesehatan, dan perawatan kebutuhan sehari-hari untuk kucing dan anjing.</p>
+      <a class="btn btn-utama me-2 mb-2" href="booking.html"><svg class="paw" viewBox="0 0 32 32" aria-hidden="true"><ellipse cx="16" cy="22" rx="8" ry="7"/><circle cx="6" cy="13" r="3.6"/><circle cx="12" cy="7" r="3.8"/><circle cx="20" cy="7" r="3.8"/><circle cx="26" cy="13" r="3.6"/></svg>Booking Sekarang</a><a class="btn btn-garis mb-2" href="#tentang">Kenali Perusahaan</a>
+    </div>
+    <div class="col-lg-5 text-center"><img class="maskot" src="assets/maskot/maskot-stroberi.svg" alt="Mimi bermain stroberi"></div>
+  </div></div>
+</section>
+<svg class="ombak" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true"><path class="lapis-2" d="M0 0h1440v38c-150 30-270-6-420 4s-250 22-400-4-260-12-380 8S80 58 0 48z"/><path class="lapis-1" d="M0 0h1440v22c-120 40-240 40-360 12s-240-28-360 0-240 28-360 0S120 6 0 34z"/></svg>
+<div class="container">
+  <nav class="loncat" aria-label="Bagian halaman"><a class="chip" href="#tentang">Tentang</a><a class="chip" href="#bidang">Bidang Usaha</a><a class="chip" href="#informasi">Informasi</a><a class="chip" href="#kontak">Kontak</a></nav>
+  <section id="tentang" class="py-3">
+    <h2 class="judul-bagian">Tentang Perusahaan</h2>
+    <div class="row g-3">
+      <div class="col-lg-6"><div class="kotak biru h-100"><h3 class="h5">Apa itu perusahaan petcare?</h3>
+        <p>Perusahaan petcare (perawatan hewan peliharaan) adalah bisnis yang bergerak di bidang penyediaan produk, layanan kesehatan, dan perawatan kebutuhan sehari-hari hewan peliharaan, seperti kucing dan anjing.</p>
+        <p>PT PawCeria Indonesia menjalankan ketiganya dalam satu lokasi di Bandung, dengan merek PawCeria.</p>
+        <div class="d-flex flex-wrap gap-2"><a class="btn btn-utama btn-sm" href="detail.html?id=1">Profil Perusahaan</a><a class="btn btn-garis btn-sm" href="detail.html?id=2">Visi dan Misi</a><a class="btn btn-garis btn-sm" href="detail.html?id=3">Perjalanan</a></div></div></div>
+      <div class="col-lg-6"><div class="kotak h-100"><h3 class="h5">Data perusahaan</h3><table class="table fakta mb-0"><tbody><tr><th scope="row">Nama perusahaan</th><td class="text-break">PT PawCeria Indonesia</td></tr><tr><th scope="row">Nama merek dan website</th><td class="text-break">PawCeria</td></tr><tr><th scope="row">Jenis usaha</th><td class="text-break">Petcare (perawatan hewan peliharaan)</td></tr><tr><th scope="row">Tahun berdiri</th><td class="text-break">2021</td></tr><tr><th scope="row">Kantor pusat</th><td class="text-break">Bandung, Jawa Barat</td></tr><tr><th scope="row">Hewan yang dilayani</th><td class="text-break">Kucing dan anjing</td></tr><tr><th scope="row">Jam operasional</th><td class="text-break">Setiap hari, 09.00-17.00 WIB</td></tr><tr><th scope="row">Email</th><td class="text-break">halo@pawceria.example.com</td></tr></tbody></table></div></div>
+    </div>
+  </section>
+  <section id="bidang" class="py-3">
+    <h2 class="judul-bagian">Bidang Usaha Utama</h2>
+    <div class="row g-3 urutan"><div class="col-lg-4"><div class="kotak h-100 d-flex flex-column"><span class="angka">1</span><h3 class="h5">Makanan dan Nutrisi</h3><p>Memproduksi dan menjual pakan serta pelengkap nutrisi hewan.</p><ul class="daftar-isi"><li>Pakan harian</li><li>Makanan basah dan kering</li><li>Camilan</li><li>Vitamin dan suplemen khusus hewan</li></ul><a class="btn btn-garis btn-sm mt-auto align-self-start" href="detail.html?id=6">Selengkapnya</a></div></div><div class="col-lg-4"><div class="kotak h-100 d-flex flex-column"><span class="angka">2</span><h3 class="h5">Kesehatan Veteriner</h3><p>Layanan kesehatan hewan melalui klinik dan dokter hewan.</p><ul class="daftar-isi"><li>Klinik hewan dan dokter hewan</li><li>Vaksinasi</li><li>Diagnostik</li><li>Telemedisin atau konsultasi daring</li></ul><a class="btn btn-garis btn-sm mt-auto align-self-start" href="detail.html?id=8">Selengkapnya</a></div></div><div class="col-lg-4"><div class="kotak h-100 d-flex flex-column"><span class="angka">3</span><h3 class="h5">Perawatan dan Ritel</h3><p>Grooming, penitipan, dan pet shop untuk kebutuhan harian.</p><ul class="daftar-isi"><li>Mandi dan potong bulu</li><li>Pembersihan telinga dan kuku</li><li>Pet hotel (penitipan)</li><li>Aksesori, kandang, mainan, dan pasir</li></ul><a class="btn btn-garis btn-sm mt-auto align-self-start" href="detail.html?id=12">Selengkapnya</a></div></div></div>
+  </section>
+  <section id="informasi" class="py-3">
+    <h2 class="judul-bagian">Kumpulan Informasi</h2>
+    <p class="text-center">Pilih salah satu kartu untuk membuka halaman detail.</p>
+    <label class="visually-hidden" for="cari">Cari informasi</label>
+    <input type="search" class="form-control cari mx-auto" id="cari" placeholder="Cari, misalnya vaksin">
+    <div class="d-flex flex-wrap justify-content-center gap-2 my-3" id="filter"></div>
+    <p class="text-center small" id="jumlah" aria-live="polite"></p>
+    <div class="row g-3" id="daftarInformasi"></div>
+  </section>
+  <section class="py-4 my-3 panel-cara"><h2 class="judul-bagian mb-3">Cara Memakai Layanan</h2><div class="row g-3 text-center urutan"><div class="col-6 col-lg-3"><div class="kotak h-100"><span class="angka">1</span><h3 class="h6">Daftar dan login</h3><p class="small mb-0">Buat akun terlebih dahulu.</p></div></div><div class="col-6 col-lg-3"><div class="kotak h-100"><span class="angka">2</span><h3 class="h6">Tambah hewan</h3><p class="small mb-0">Isi data hewan kesayangan.</p></div></div><div class="col-6 col-lg-3"><div class="kotak h-100"><span class="angka">3</span><h3 class="h6">Pilih kebutuhan</h3><p class="small mb-0">Pesan layanan atau belanja di Toko.</p></div></div><div class="col-6 col-lg-3"><div class="kotak h-100"><span class="angka">4</span><h3 class="h6">Pantau</h3><p class="small mb-0">Lihat Riwayat dan catatan Kesehatan.</p></div></div></div></section>
+  <section id="kontak" class="py-3"><div class="kotak biru"><h2 class="h4">Hubungi Kami</h2>
+    <div class="row g-3"><div class="col-md-4"><strong>Alamat</strong><br>Jalan Contoh Satwa No. 8, Bandung, Jawa Barat</div><div class="col-md-4"><strong>Email</strong><br><span class="text-break">halo@pawceria.example.com</span></div><div class="col-md-4"><strong>Jam operasional</strong><br>Setiap hari, 09.00-17.00 WIB</div></div></div></section>
+  <p class="text-center small">PT PawCeria Indonesia beserta seluruh data, produk, alamat, dan harganya adalah contoh fiktif untuk tugas kuliah.</p>
+</div>
+</main>
+<footer><small id="footerText"></small></footer>
+<script src="assets/js/config.js"></script>
+<script src="assets/js/common.js"></script>
+<script src="assets/js/data.js"></script>
+<script src="assets/js/app.js"></script>
+<script src="assets/js/navbar.js"></script>
+</body>
+</html>

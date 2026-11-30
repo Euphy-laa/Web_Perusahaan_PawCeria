@@ -1,5 +1,13 @@
 [
   {
+    "id": 1,
+    "judul": "Profil PT PawCeria Indonesia",
+    "kategori": "Perusahaan",
+    "keterangan": "Berdiri 2021 · Bandung",
+    "ringkasan": "Identitas, latar belakang, bidang usaha, dan pelanggan kami.",
+    "isi": "PT PawCeria Indonesia adalah perusahaan petcare (perawatan hewan peliharaan), yaitu bisnis yang bergerak di bidang penyediaan produk, layanan kesehatan, dan perawatan kebutuhan sehari-hari hewan peliharaan seperti kucing dan anjing.\n\nIdentitas perusahaan:\n- Nama perusahaan: PT PawCeria Indonesia.\n- Merek dan website: PawCeria.\n- Slogan: Rawat, sehat, dan ceria bersama.\n- Jenis usaha: petcare.\n- Tahun berdiri: 2021.\n- Kantor pusat: Bandung, Jawa Barat.\n- Hewan yang dilayani: kucing dan anjing.\n\nLatar belakang:\nPawCeria berawal dari layanan grooming di Bandung. Pemilik hewan sering harus mendatangi beberapa tempat untuk membeli pakan, memeriksakan kesehatan, dan merawat bulu. Karena itu perusahaan berkembang agar kebutuhan tersebut tersedia dalam satu lokasi.\n\nNama PawCeria menggambarkan tujuan kami, yaitu hewan peliharaan yang terawat dan ceria.\n\nBidang usaha utama:\n- Makanan dan nutrisi: memproduksi dan menjual pakan harian, makanan basah dan kering, camilan, serta vitamin atau suplemen khusus hewan.\n- Kesehatan veteriner: klinik hewan, layanan dokter hewan, vaksinasi, diagnostik, dan konsultasi daring.\n- Perawatan dan ritel: mandi, potong bulu, pembersihan telinga dan kuku, pet hotel, serta pet shop.\n\nPelanggan kami:\n- Pemilik kucing dan anjing, baik yang baru pertama memelihara maupun yang sudah berpengalaman.\n- Pemilik yang membutuhkan tempat penitipan saat bepergian.\n- Pemilik yang ingin mencatat dan memantau perawatan hewannya."
+  },
+  {
     "id": 2,
     "judul": "Visi, Misi, dan Nilai",
     "kategori": "Perusahaan",
@@ -190,5 +198,21 @@
     "keterangan": "November 2026",
     "ringkasan": "Website kini memuat catatan kesehatan, toko, dan riwayat.",
     "isi": "PawCeria memperkenalkan fitur digital untuk membantu pemilik mengatur kebutuhan hewannya.\n\nYang dapat dilakukan:\n- Mencatat kesehatan dan berat badan hewan.\n- Memesan jadwal layanan.\n- Melihat produk di Toko.\n- Bertanya informasi umum melalui chat otomatis.\n- Melihat kembali riwayat."
+  },
+  {
+    "id": 26,
+    "judul": "Contoh Judul",
+    "kategori": "Contoh Kategori",
+    "keterangan": "Contoh Keterangan",
+    "ringkasan": "Contoh Ringkasan",
+    "isi": "Contoh Isi"
+  },
+  {
+    "id": 27,
+    "judul": "Klinik Veteriner & Konsultasi Kesehatan Hewan",
+    "kategori": "Kesehatan",
+    "keterangan": "Buka Setiap Hari · Layanan Darurat 24 Jam",
+    "ringkasan": "Pemeriksaan medis menyeluruh, vaksinasi rutin, sterilisasi, dan konsultasi dokter hewan secara langsung maupun daring.",
+    "isi": "Klinik Veteriner PawCeria hadir untuk memberikan penanganan medis yang cepat, akurat, dan penuh kasih sayang bagi kucing dan anjing kesayangan Anda.\n\nLayanan medis yang tersedia:\n- Pemeriksaan Umum & Diagnostik: pengecekan kondisi fisik rutin, tes darah lengkap, pemeriksaan mikroskopis, serta USG hewan.\n- Vaksinasi & Obat Cacing: program vaksinasi dasar hingga tahunan untuk mencegah penyakit menular berbahaya seperti panleukopenia, distemper, dan rabies.\n- Tindakan Bedah & Sterilisasi: layanan kebiri (neuter/spay) dan penanganan luka dengan prosedur anestesi yang aman serta pemantauan pascaoperasi.\n- Konsultasi Daring (Telemedisin): layanan tanya jawab langsung dengan dokter hewan bersertifikat untuk keluhan ringan atau panduan nutrisi harian.\n\nFasilitas klinik:\n- Ruang pemeriksaan terpisah antara kucing dan anjing guna meminimalkan rasa cemas pada hewan.\n- Ruang rawat inap bersih dengan pemantauan suhu dan kondisi kesehatan secara berkala.\n- Apotek hewan lengkap yang menyediakan obat resep dokter serta suplemen pemulihan.\n\nProsedur kunjungan:\n- Pemilik hewan disarankan membawa buku catatan vaksin atau riwayat medis sebelumnya saat berkunjung.\n- Untuk kasus darurat seperti keracunan atau cedera berat, pasien akan langsung ditangani melalui jalur prioritas tanpa perlu antre."
   }
 ]
