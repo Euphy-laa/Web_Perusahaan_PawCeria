@@ -1,4 +1,3 @@
-// Mengembalikan data/pawceria.json ke data awal: npm run reset
 const fs = require("fs");
 const path = require("path");
 const folder = path.join(__dirname, "data");

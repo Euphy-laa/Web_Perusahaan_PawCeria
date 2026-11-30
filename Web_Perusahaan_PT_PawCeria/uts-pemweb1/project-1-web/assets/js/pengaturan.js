@@ -26,7 +26,6 @@ $("formProfil").addEventListener("submit", event => {
   }
 });
 
-// Password akun demo dikunci agar tetap bisa dipakai saat penilaian
 const demo = userLogin === akunDemo.username;
 $("infoDemo").hidden = !demo;
 $("formPassword").querySelectorAll("input, button").forEach(x => x.disabled = demo);

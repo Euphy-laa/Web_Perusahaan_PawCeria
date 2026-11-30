@@ -1,13 +1,11 @@
-// Mengambil id dari URL, contoh: detail.html?id=4
+
 const id = Number(new URLSearchParams(window.location.search).get("id"));
 const info = dataInformasi.find(i => i.id === id);
 
-// Paragraf dipisah baris kosong, baris berawalan "- " menjadi daftar
 const formatIsi = teks => teks.split("\n\n").map(blok => {
   const baris = blok.split("\n");
   const biasa = baris.filter(b => !b.startsWith("- ")).join(" ");
   const butir = baris.filter(b => b.startsWith("- "));
-  // Baris berakhiran ":" tepat sebelum daftar atau berdiri sendiri menjadi subjudul
   const subjudul = biasa.endsWith(":") && biasa.length < 60;
   return (subjudul ? `<h2 class="h5 mt-4">${biasa.slice(0, -1)}</h2>` : biasa ? `<p>${biasa}</p>` : "") + (butir.length ? `<ul class="daftar-isi">${butir.map(b => `<li>${b.slice(2)}</li>`).join("")}</ul>` : "");
 }).join("");

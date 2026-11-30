@@ -1,4 +1,4 @@
-// Booking layanan: isi pilihan, periksa ringkasan, lalu simpan
+// Booking layanan: isi pilihan, periksa ringkasan, simpan
 const hewanSaya = ambil("hewan");
 let pesanan = null;
 

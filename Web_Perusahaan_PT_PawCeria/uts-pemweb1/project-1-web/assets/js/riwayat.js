@@ -1,4 +1,4 @@
-// Riwayat layanan, belanja, dan kesehatan dalam satu halaman
+// Riwayat layanan, belanja, dan kesehatan 
 const JENIS = ["Semua", "Layanan", "Belanja", "Kesehatan"];
 const asal = new URLSearchParams(window.location.search).get("jenis");
 let jenisAktif = JENIS.includes(asal) ? asal : "Semua";

@@ -1,4 +1,4 @@
-// Mode gelap dan terang. File ini dimuat di <head> agar warna tidak berkedip.
+// Mode gelap dan terang
 const akarHalaman = document.documentElement;
 
 function pasangTema(tema) {

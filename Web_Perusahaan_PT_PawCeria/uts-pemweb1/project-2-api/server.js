@@ -8,7 +8,6 @@ const PORT = process.env.PORT || 3000;
 const FILE = path.join(__dirname, "data", "pawceria.json");
 const KOLOM = ["judul", "kategori", "keterangan", "ringkasan", "isi"];
 
-// Body diterima sebagai raw JSON, raw Text berisi JSON, atau x-www-form-urlencoded
 app.use(express.json({ type: ["application/json", "application/javascript", "text/*"] }));
 app.use(express.urlencoded({ extended: false }));
 app.use((req, res, next) => {
@@ -25,7 +24,6 @@ const tidakAda = res => res.status(404).json({ message: "Data tidak ditemukan" }
 const teksTerisi = nilai => typeof nilai === "string" && nilai.trim() !== "";
 const rapikan = (body, kolom) => Object.fromEntries(kolom.map(k => [k, body[k].trim()]));
 
-// POST dan PUT: semua kolom wajib berupa teks yang tidak kosong
 function validasiLengkap(req, res, next) {
   const salah = KOLOM.filter(k => !teksTerisi(req.body?.[k]));
   if (salah.length) {
@@ -35,7 +33,6 @@ function validasiLengkap(req, res, next) {
   next();
 }
 
-// PATCH: cukup kolom yang ingin diubah, minimal satu
 function validasiSebagian(req, res, next) {
   const dikirim = KOLOM.filter(k => req.body?.[k] !== undefined);
   if (!dikirim.length) {
@@ -49,7 +46,6 @@ function validasiSebagian(req, res, next) {
   next();
 }
 
-// Halaman awal: daftar endpoint
 app.get("/", (req, res) => res.json({
   nama: "API PT PawCeria Indonesia",
   endpoint: [
@@ -124,7 +120,7 @@ app.use((req, res) => {
   res.status(404).json({ message: "Endpoint tidak ditemukan", diterima: `${req.method} ${req.originalUrl}`, saran });
 });
 
-// Penanganan error, misalnya format JSON pada body salah
+// Penanganan error
 app.use((err, req, res, next) => {
   console.error(err.message);
   const status = err.status || 500;

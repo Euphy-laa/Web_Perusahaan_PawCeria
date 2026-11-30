@@ -1,4 +1,4 @@
-// Data dummy perusahaan (sama dengan data awal API di Project 2)
+// Data dummy perusahaan 
 const dataInformasi = [
   {
     "id": 1,

@@ -1,0 +1,7 @@
+# Use this workspace to collaborate
+workspace:
+  id: c177c743-996b-48c9-824a-431b73961493
+
+localResources:
+  collections:
+    - ../Web_Perusahaan_PT_PawCeria/uts-pemweb1/project-2-api/postman/PawCeria.postman_collection.json
