@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-10 -14 460 478">
+<style>
+.badan,.kepala,.buah,.tangan,.pupil,.mata,.mulut,.telinga-kiri,.telinga-kanan,.ekor-kiri,.ekor-kanan{animation-duration:7s;animation-iteration-count:infinite;animation-timing-function:ease-in-out}
+.badan{animation-name:napas;transform-origin:220px 440px}
+.kepala{animation-name:tunduk;transform-origin:220px 290px}
+.buah{animation-name:lempar;transform-origin:220px 355px}
+.tangan{animation-name:ayun}
+.pupil{animation-name:lirik}
+.mata{animation-name:kedip;transform-box:fill-box;transform-origin:center}
+@keyframes napas{0%,25%,50%,90%,100%{transform:scale(1,1)}12%,95%{transform:scale(1.008,.992)}57%{transform:scale(1.02,.975)}63%{transform:scale(.99,1.012)}78%{transform:scale(1.015,.985)}}
+/* 20-45%: melihat buah. 55-80%: melempar lalu menangkap */
+@keyframes tunduk{0%,16%,48%,100%{transform:rotate(0)}24%,40%{transform:rotate(-4deg) translateY(5px)}66%{transform:rotate(2deg) translateY(-3px)}80%{transform:rotate(0)}}
+@keyframes lirik{0%,16%,48%,100%{transform:translate(0,0)}22%,42%{transform:translate(0,7px)}60%,70%{transform:translate(0,-5px)}77%{transform:translate(0,5px)}84%{transform:translate(0,0)}}
+@keyframes lempar{0%,55%,100%{transform:translateY(0) rotate(0)}58%{transform:translateY(8px)}67%{transform:translateY(-62px) rotate(14deg)}76%{transform:translateY(7px) rotate(0)}80%{transform:translateY(-3px)}84%{transform:translateY(0)}}
+@keyframes ayun{0%,55%,100%{transform:translateY(0)}58%{transform:translateY(7px)}63%{transform:translateY(-12px)}76%{transform:translateY(7px)}84%{transform:translateY(0)}}
+@keyframes kedip{0%,8%,12%,46%,50%,88%,92%,100%{transform:scaleY(1)}10%,48%,90%{transform:scaleY(.08)}}
+.mulut{animation-name:kunyah;transform-box:fill-box;transform-origin:50% 0}
+.telinga-kiri{animation-name:kedut-kiri;transform-origin:135px 105px}
+.telinga-kanan{animation-name:kedut-kanan;transform-origin:305px 105px}
+.ekor-kiri{animation-name:goyang-kiri;transform-origin:88px 215px}
+.ekor-kanan{animation-name:goyang-kanan;transform-origin:352px 215px}
+/* mulut tetap berbentuk "3", hanya mengembang dan mengempis */
+@keyframes kunyah{0%,4%,20%,24%,28%,32%,36%,40%,44%,86%,90%,94%,100%{transform:scale(1,1)}7%,13%{transform:scale(1.1,.7)}10%,16%,22%,26%,30%,34%,38%,42%{transform:scale(.92,1.4)}66%,72%{transform:scale(.9,1.5)}78%{transform:scale(1,1)}88%,92%{transform:scale(1.12,.75)}}
+@keyframes kedut-kiri{0%,14%,22%,70%,100%{transform:rotate(0)}17%{transform:rotate(-9deg)}19%{transform:rotate(2deg)}}
+@keyframes kedut-kanan{0%,48%,56%,100%{transform:rotate(0)}51%{transform:rotate(9deg)}53%{transform:rotate(-2deg)}}
+@keyframes goyang-kiri{0%,50%,100%{transform:rotate(0)}25%{transform:rotate(3deg)}67%{transform:rotate(6deg)}78%{transform:rotate(-2deg)}}
+@keyframes goyang-kanan{0%,50%,100%{transform:rotate(0)}25%{transform:rotate(-3deg)}67%{transform:rotate(-6deg)}78%{transform:rotate(2deg)}}
+.koin{animation:k-koin 2.4s ease-in-out infinite;transform-origin:220px 318px}@keyframes k-koin{0%{transform:translateY(-34px) rotate(-20deg);opacity:0}15%{opacity:1}55%{transform:translateY(24px) rotate(10deg);opacity:1}62%,100%{transform:translateY(30px) scale(.4);opacity:0}}
+.alat{animation:k-alat 2.4s ease-in-out infinite;transform-origin:220px 440px}@keyframes k-alat{0%,55%,85%,100%{transform:scale(1)}65%{transform:scale(1.08,.93)}75%{transform:scale(.97,1.04)}}
+.kepala{animation:k-kepala 2.4s ease-in-out infinite;}@keyframes k-kepala{0%,100%{transform:rotate(-2deg)}50%{transform:rotate(2deg)}}
+.pupil{animation:ikut 2.4s ease-in infinite}@keyframes ikut{0%{transform:translate(0,-3px)}55%,80%{transform:translate(0,8px)}100%{transform:translate(0,-3px)}}
+</style>
+<g class="badan" stroke="#1f2342" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+  <!-- badan gemuk dengan dua kaki pendek -->
+  <path fill="#fff" d="M143 285C124 312 117 345 120 376c2 18 8 30 7 42-2 24 9 34 32 33 20 0 28-11 28-27 20 5 46 5 66 0 0 16 8 27 28 27 23 1 34-9 32-33-1-12 5-24 7-42 3-31-4-64-23-91z"/>
+  <g class="kepala">
+    <!-- telinga kucing -->
+    <g class="telinga-kiri"><path fill="#fff" d="M91 150C72 105 70 55 86 25c37 8 76 35 97 63z"/><path fill="none" stroke="#b9c3dc" stroke-width="3.5" d="M101 115C91 90 89 68 94 49c21 7 41 21 56 37"/><path fill="#e3e8f5" stroke="#8f99bd" stroke-width="2.5" d="M98 101q8-9 7-30 8 15 10 20 4-10 13-17-2 13 0 18 7-6 17-7-9 9-12 20-18 4-35-4z"/></g>
+    <g class="telinga-kanan"><path fill="#fff" d="M349 150c19-45 21-95 5-125-37 8-76 35-97 63z"/><path fill="none" stroke="#b9c3dc" stroke-width="3.5" d="M339 115c10-25 12-47 7-66-21 7-41 21-56 37"/><path fill="#e3e8f5" stroke="#8f99bd" stroke-width="2.5" d="M342 101q-8-9-7-30-8 15-10 20-4-10-13-17 2 13 0 18-7-6-17-7 9 9 12 20 18 4 35-4z"/></g>
+    <!-- twintail bergelombang -->
+    <g class="ekor-kiri"><path fill="#5b8fe3" d="M96 208C47 213 17 249 31 291c8 25-7 42-27 55 18 15 45 12 57-2-1 22 14 35 36 37-9-18-5-31 6-46 20-28 22-80-7-127z"/><path fill="none" stroke="#a9c8f5" stroke-width="7" d="M59 253q-14 21-5 44"/></g>
+    <g class="ekor-kanan"><path fill="#5b8fe3" d="M344 208c49 5 79 41 65 83-8 25 7 42 27 55-18 15-45 12-57-2 1 22-14 35-36 37 9-18 5-31-6-46-20-28-22-80 7-127z"/><path fill="none" stroke="#a9c8f5" stroke-width="7" d="M381 253q14 21 5 44"/></g>
+    <!-- rambut belakang -->
+    <path fill="#5b8fe3" d="M220 63C128 63 76 124 78 207c1 41 9 69 30 91h224c21-22 29-50 30-91 2-83-50-144-142-144z"/>
+    <!-- wajah lebar dengan pipi tembam -->
+    <path fill="#fff" d="M220 105c-73 0-122 43-125 106-1 22-12 36-10 55 4 35 60 54 135 54s131-19 135-54c2-19-9-33-10-55-3-63-52-106-125-106z"/>
+    <!-- poni belah tengah dan helai samping -->
+    <path fill="#5b8fe3" d="M95 214C82 123 135 70 220 70s138 53 125 144c-24-12-43-28-49-48q-9 16-30 18 5-10 2-19c-18 0-36-14-42-37-6 23-24 37-42 37q-3 9 2 19-21-2-30-18c-6 20-25 36-49 48z"/>
+    <path fill="#5b8fe3" d="M96 176c-17 41-17 94 8 133 6-18 8-26 5-39 7 11 15 17 25 19-18-29-20-65-12-101zM344 176c17 41 17 94-8 133-6-18-8-26-5-39-7 11-15 17-25 19 18-29 20-65 12-101z"/>
+    <path fill="none" stroke="#a9c8f5" stroke-width="9" d="M143 119q17-19 39-26M274 94q16 6 27 18"/>
+    <path fill="none" d="M221 71c-3-22 9-35 29-31-13 5-18 14-16 25"/>
+    <!-- bintang kuning di kedua ikatan rambut -->
+    <g fill="#ffd54a" stroke-width="4">
+      <path d="M91 194l7.5 16 17.5 2-13 12 3.5 17.5-15.5-9-15.5 9 3.5-17.5-13-12 17.5-2z"/>
+      <path d="M349 194l7.5 16 17.5 2-13 12 3.5 17.5-15.5-9-15.5 9 3.5-17.5-13-12 17.5-2z"/>
+    </g>
+    <!-- jepit rambut berbentuk ikan -->
+    <g transform="rotate(-16 299 142)" stroke-width="4"><path fill="#7fe0c3" d="M276 142c12-19 35-19 47-4l17-12v32l-17-12c-12 15-35 15-47-4z"/><circle cx="291" cy="139" r="3.5" fill="#1f2342" stroke="none"/></g>
+    <!-- mata: bulat besar, garis atas tebal -->
+    <g class="mata">
+      <g stroke="none" fill="#fff"><ellipse cx="156" cy="225" rx="37" ry="37"/><ellipse cx="284" cy="225" rx="37" ry="37"/></g>
+      <g class="pupil" stroke="none">
+        <g stroke="#7a2455" stroke-width="3" fill="#f27bb0"><ellipse cx="158" cy="226" rx="30" ry="32"/><ellipse cx="282" cy="226" rx="30" ry="32"/></g>
+        <path fill="#c43f82" d="M130 217c4-30 52-30 56 0-14 9-42 9-56 0zM254 217c4-30 52-30 56 0-14 9-42 9-56 0z"/>
+        <g fill="#8d2760"><ellipse cx="158" cy="224" rx="12" ry="14"/><ellipse cx="282" cy="224" rx="12" ry="14"/></g>
+        <g fill="#ffc4dd"><path d="M137 240q21 16 42 0q-5 16-21 16t-21-16zM261 240q21 16 42 0q-5 16-21 16t-21-16z"/></g>
+        <g fill="#fff"><ellipse cx="145" cy="209" rx="11" ry="8" transform="rotate(-25 145 209)"/><ellipse cx="269" cy="209" rx="11" ry="8" transform="rotate(-25 269 209)"/><circle cx="173" cy="239" r="4"/><circle cx="297" cy="239" r="4"/></g>
+      </g>
+      <path fill="none" stroke-width="10" d="M117 217c10-37 63-43 79-8M323 217c-10-37-63-43-79-8"/>
+    </g>
+    <g stroke="none" fill="#ffc2c9"><ellipse cx="120" cy="277" rx="24" ry="15"/><ellipse cx="320" cy="277" rx="24" ry="15"/></g>
+    <path fill="none" stroke="#e8808f" stroke-width="3" d="M109 271l-6 12M123 271l-6 12M137 271l-6 12M311 271l-6 12M325 271l-6 12M339 271l-6 12"/>
+    <path fill="none" d="M201 269q8 14 19 2q11 12 19-2"/>
+  </g>
+<g class="alat"><path fill="#ff9fbe" d="M148 366q4-33 46-33h52q56 4 52 52-3 29-27 40v16h-24v-10h-54v10h-24v-17q-25-14-21-58z"/><path fill="#ff9fbe" d="M160 345l-4-26 29 14z"/><path fill="none" stroke-width="7" d="M200 345h40"/><circle cx="183" cy="372" r="5" fill="#1f2342"/><ellipse cx="272" cy="386" rx="20" ry="15" fill="#ff7fa8"/><path fill="none" stroke-width="4" d="M266 382v8M278 382v8"/></g>
+<g class="koin"><circle cx="220" cy="318" r="21" fill="#ffd54a"/><text x="220" y="326" font-size="22" fill="#1f2342" font-family="Arial,sans-serif" font-weight="bold" text-anchor="middle" stroke="none">Rp</text></g>
+<g class="tangan" fill="#fff"><g transform="translate(0 30)"><path d="M130 329c15 12 45 17 53 33 8 19-13 31-36 22-12-5-23-13-29-23"/><path d="M310 329c-15 12-45 17-53 33-8 19 13 31 36 22 12-5 23-13 29-23"/></g></g>
+</g>
+</svg>

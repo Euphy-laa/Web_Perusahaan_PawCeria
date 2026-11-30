@@ -1,0 +1,580 @@
+{
+  "info": {
+    "name": "API PT PawCeria Indonesia",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://localhost:3000"
+    },
+    {
+      "key": "idBaru",
+      "value": ""
+    },
+    {
+      "key": "idTerhapus",
+      "value": "999999"
+    }
+  ],
+  "item": [
+    {
+      "name": "1. GET semua data",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/api/pawceria",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "api",
+            "pawceria"
+          ]
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"Status 200\", function () { pm.response.to.have.status(200); });",
+              "pm.test(\"Respons berupa daftar\", function () { pm.expect(pm.response.json()).to.be.an('array').that.is.not.empty; });"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "2. GET data by id",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/api/pawceria/1",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "api",
+            "pawceria",
+            "1"
+          ]
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"Status 200\", function () { pm.response.to.have.status(200); });",
+              "pm.test(\"Id sesuai\", function () { pm.expect(pm.response.json().id).to.eql(1); });"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "3. POST tambah data",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "{{baseUrl}}/api/pawceria",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "api",
+            "pawceria"
+          ]
+        },
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"judul\": \"Perawatan Gigi Hewan\",\n  \"kategori\": \"Perawatan\",\n  \"keterangan\": \"Contoh data baru\",\n  \"ringkasan\": \"Data uji untuk menambah informasi.\",\n  \"isi\": \"Informasi ini dibuat untuk menguji API.\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"Status 201\", function () { pm.response.to.have.status(201); });",
+              "if (pm.response.code === 201) { pm.collectionVariables.set(\"idBaru\", pm.response.json().id); }",
+              "pm.test(\"Judul tersimpan\", function () { pm.expect(pm.response.json().judul).to.eql('Perawatan Gigi Hewan'); });"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "4. PUT ubah seluruh data",
+      "request": {
+        "method": "PUT",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "{{baseUrl}}/api/pawceria/{{idBaru}}",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "api",
+            "pawceria",
+            "{{idBaru}}"
+          ]
+        },
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"judul\": \"Perawatan Gigi Hewan (Diperbarui)\",\n  \"kategori\": \"Perawatan\",\n  \"keterangan\": \"Contoh data baru\",\n  \"ringkasan\": \"Data uji yang sudah diubah dengan PUT.\",\n  \"isi\": \"Informasi ini dibuat untuk menguji API.\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      },
+      "event": [
+        {
+          "listen": "prerequest",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "const base = pm.collectionVariables.get(\"baseUrl\");",
+              "function buatDataUji() {",
+              "  pm.sendRequest({ url: base + \"/api/pawceria\", method: \"POST\",",
+              "    header: { \"Content-Type\": \"application/json\" },",
+              "    body: { mode: \"raw\", raw: JSON.stringify({\"judul\": \"Perawatan Gigi Hewan\", \"kategori\": \"Perawatan\", \"keterangan\": \"Contoh data baru\", \"ringkasan\": \"Data uji untuk menambah informasi.\", \"isi\": \"Informasi ini dibuat untuk menguji API.\"}) }",
+              "  }, (err, res) => { if (!err && res.code === 201) pm.collectionVariables.set(\"idBaru\", res.json().id); });",
+              "}",
+              "const id = pm.collectionVariables.get(\"idBaru\");",
+              "if (!id) {",
+              "  buatDataUji();",
+              "} else {",
+              "  pm.sendRequest(base + \"/api/pawceria/\" + id, (err, res) => { if (!err && res.code === 404) buatDataUji(); });",
+              "}"
+            ]
+          }
+        },
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"Status 200\", function () { pm.response.to.have.status(200); });",
+              "pm.test(\"Judul berubah\", function () { pm.expect(pm.response.json().judul).to.include('Diperbarui'); });"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "5. PATCH ubah sebagian data",
+      "request": {
+        "method": "PATCH",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "{{baseUrl}}/api/pawceria/{{idBaru}}",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "api",
+            "pawceria",
+            "{{idBaru}}"
+          ]
+        },
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"keterangan\": \"Diubah dengan PATCH\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      },
+      "event": [
+        {
+          "listen": "prerequest",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "const base = pm.collectionVariables.get(\"baseUrl\");",
+              "function buatDataUji() {",
+              "  pm.sendRequest({ url: base + \"/api/pawceria\", method: \"POST\",",
+              "    header: { \"Content-Type\": \"application/json\" },",
+              "    body: { mode: \"raw\", raw: JSON.stringify({\"judul\": \"Perawatan Gigi Hewan\", \"kategori\": \"Perawatan\", \"keterangan\": \"Contoh data baru\", \"ringkasan\": \"Data uji untuk menambah informasi.\", \"isi\": \"Informasi ini dibuat untuk menguji API.\"}) }",
+              "  }, (err, res) => { if (!err && res.code === 201) pm.collectionVariables.set(\"idBaru\", res.json().id); });",
+              "}",
+              "const id = pm.collectionVariables.get(\"idBaru\");",
+              "if (!id) {",
+              "  buatDataUji();",
+              "} else {",
+              "  pm.sendRequest(base + \"/api/pawceria/\" + id, (err, res) => { if (!err && res.code === 404) buatDataUji(); });",
+              "}"
+            ]
+          }
+        },
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"Status 200\", function () { pm.response.to.have.status(200); });",
+              "pm.test(\"Keterangan berubah\", function () { pm.expect(pm.response.json().keterangan).to.eql('Diubah dengan PATCH'); });",
+              "pm.test(\"Kolom lain tetap ada\", function () { pm.expect(pm.response.json().judul).to.be.a('string').and.not.empty; });"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "6. DELETE hapus data",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/api/pawceria/{{idBaru}}",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "api",
+            "pawceria",
+            "{{idBaru}}"
+          ]
+        }
+      },
+      "event": [
+        {
+          "listen": "prerequest",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "const base = pm.collectionVariables.get(\"baseUrl\");",
+              "function buatDataUji() {",
+              "  pm.sendRequest({ url: base + \"/api/pawceria\", method: \"POST\",",
+              "    header: { \"Content-Type\": \"application/json\" },",
+              "    body: { mode: \"raw\", raw: JSON.stringify({\"judul\": \"Perawatan Gigi Hewan\", \"kategori\": \"Perawatan\", \"keterangan\": \"Contoh data baru\", \"ringkasan\": \"Data uji untuk menambah informasi.\", \"isi\": \"Informasi ini dibuat untuk menguji API.\"}) }",
+              "  }, (err, res) => { if (!err && res.code === 201) pm.collectionVariables.set(\"idBaru\", res.json().id); });",
+              "}",
+              "const id = pm.collectionVariables.get(\"idBaru\");",
+              "if (!id) {",
+              "  buatDataUji();",
+              "} else {",
+              "  pm.sendRequest(base + \"/api/pawceria/\" + id, (err, res) => { if (!err && res.code === 404) buatDataUji(); });",
+              "}"
+            ]
+          }
+        },
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"Status 200\", function () { pm.response.to.have.status(200); });",
+              "if (pm.response.code === 200) { pm.collectionVariables.set(\"idTerhapus\", pm.response.json().data.id); pm.collectionVariables.set(\"idBaru\", \"\"); }",
+              "pm.test(\"Pesan berhasil\", function () { pm.expect(pm.response.json().message).to.eql('Data berhasil dihapus'); });"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "7. GET setelah dihapus (404)",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/api/pawceria/{{idTerhapus}}",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "api",
+            "pawceria",
+            "{{idTerhapus}}"
+          ]
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"Status 404\", function () { pm.response.to.have.status(404); });"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "8. POST data tidak lengkap (400)",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "{{baseUrl}}/api/pawceria",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "api",
+            "pawceria"
+          ]
+        },
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"judul\": \"\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"Status 400\", function () { pm.response.to.have.status(400); });"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "9. PUT data tidak lengkap (400)",
+      "request": {
+        "method": "PUT",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "{{baseUrl}}/api/pawceria/1",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "api",
+            "pawceria",
+            "1"
+          ]
+        },
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"judul\": \"Hanya judul\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"Status 400\", function () { pm.response.to.have.status(400); });"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "10. PATCH tanpa kolom (400)",
+      "request": {
+        "method": "PATCH",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "{{baseUrl}}/api/pawceria/1",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "api",
+            "pawceria",
+            "1"
+          ]
+        },
+        "body": {
+          "mode": "raw",
+          "raw": "{}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"Status 400\", function () { pm.response.to.have.status(400); });"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "11. PUT id tidak ada (404)",
+      "request": {
+        "method": "PUT",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "{{baseUrl}}/api/pawceria/999999",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "api",
+            "pawceria",
+            "999999"
+          ]
+        },
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"judul\": \"Perawatan Gigi Hewan\",\n  \"kategori\": \"Perawatan\",\n  \"keterangan\": \"Contoh data baru\",\n  \"ringkasan\": \"Data uji untuk menambah informasi.\",\n  \"isi\": \"Informasi ini dibuat untuk menguji API.\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"Status 404\", function () { pm.response.to.have.status(404); });"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "12. PATCH id tidak ada (404)",
+      "request": {
+        "method": "PATCH",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "{{baseUrl}}/api/pawceria/999999",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "api",
+            "pawceria",
+            "999999"
+          ]
+        },
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"judul\": \"x\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"Status 404\", function () { pm.response.to.have.status(404); });"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "13. DELETE id tidak ada (404)",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/api/pawceria/999999",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "api",
+            "pawceria",
+            "999999"
+          ]
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"Status 404\", function () { pm.response.to.have.status(404); });"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Riwayat - PawCeria | PT PawCeria Indonesia</title>
+  <link href="assets/vendor/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/css/style.css" rel="stylesheet">
+  <script src="assets/js/tema.js"></script>
+</head>
+<body class="d-flex flex-column min-vh-100 h-riwayat">
+<header class="atas">
+  <div class="container d-flex justify-content-between align-items-center gap-2">
+    <a class="merek" href="index.html"><svg class="paw" viewBox="0 0 32 32" aria-hidden="true"><ellipse cx="16" cy="22" rx="8" ry="7"/><circle cx="6" cy="13" r="3.6"/><circle cx="12" cy="7" r="3.8"/><circle cx="20" cy="7" r="3.8"/><circle cx="26" cy="13" r="3.6"/></svg>PawCeria</a>
+    <div class="d-flex gap-2 align-items-center">
+      <button type="button" class="btn btn-garis btn-sm" id="btnTema" aria-label="Ubah tema">Gelap</button>
+      <div class="d-flex gap-2" id="navAkun"><button type="button" class="btn btn-utama btn-sm" id="btnLogout">Logout</button></div>
+    </div>
+  </div>
+</header>
+<nav class="tab-anggota" aria-label="Menu anggota"><div class="container"><a href="menu.html">Menu</a><a href="hewan.html">Hewan Saya</a><a href="kesehatan.html">Kesehatan</a><a href="booking.html">Layanan</a><a href="toko.html">Toko</a><a href="chat.html">Chat</a><a href="riwayat.html" class="aktif" aria-current="page">Riwayat</a><a href="pengaturan.html">Pengaturan</a></div></nav>
+<main class="flex-grow-1">
+<div class="container py-4">
+  <section class="spanduk">
+    <div><span class="gelembung">Waktunya mengingat-ingat!</span><h1 class="text-break">Riwayat</h1><p class="mb-0">Layanan, belanja, dan catatan kesehatan Anda.</p></div>
+    <img class="maskot kecil" src="assets/maskot/maskot-alarm.svg" alt="Mimi memegang jam alarm">
+  </section>
+  <div class="d-flex flex-wrap justify-content-center gap-2 my-3" id="filter"></div>
+  <div class="mx-auto lebar-sedang"><div id="pesan" role="alert"></div><div id="daftarRiwayat"></div></div>
+</div>
+</main>
+<footer><small id="footerText"></small></footer>
+<script src="assets/js/config.js"></script>
+<script src="assets/js/common.js"></script>
+<script src="assets/js/auth.js"></script>
+<script src="assets/js/wajib-login.js"></script>
+<script src="assets/js/riwayat.js"></script>
+</body>
+</html>
