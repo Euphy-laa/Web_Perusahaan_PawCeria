@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Detail Informasi - PawCeria | PT PawCeria Indonesia</title>
+  <link href="assets/vendor/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/css/style.css" rel="stylesheet">
+  <script src="assets/js/tema.js"></script>
+</head>
+<body class="d-flex flex-column min-vh-100 h-detail">
+<header class="atas">
+  <div class="container d-flex justify-content-between align-items-center gap-2">
+    <a class="merek" href="index.html"><svg class="paw" viewBox="0 0 32 32" aria-hidden="true"><ellipse cx="16" cy="22" rx="8" ry="7"/><circle cx="6" cy="13" r="3.6"/><circle cx="12" cy="7" r="3.8"/><circle cx="20" cy="7" r="3.8"/><circle cx="26" cy="13" r="3.6"/></svg>PawCeria</a>
+    <div class="d-flex gap-2 align-items-center">
+      <button type="button" class="btn btn-garis btn-sm" id="btnTema" aria-label="Ubah tema">Gelap</button>
+      <div class="d-flex gap-2" id="navAkun"><a class="btn btn-garis btn-sm" href="login.html">Login</a><a class="btn btn-utama btn-sm" href="register.html">Daftar</a></div>
+    </div>
+  </div>
+</header>
+<main class="flex-grow-1">
+<div class="container py-4">
+  <div class="spanduk"><div class="flex-grow-1" id="kepalaDetail"></div><img class="maskot sapaan" src="assets/maskot/maskot-stroberi.svg" alt="Mimi memegang, melirik, dan melempar stroberi"></div>
+  <div class="row g-3 mt-1"><div class="col-lg-8"><article class="kotak" id="isiDetail"></article></div><div class="col-lg-4"><aside class="kotak biru mb-3"><h2 class="h5">Data singkat perusahaan</h2><table class="table fakta mb-0"><tbody><tr><th scope="row">Nama perusahaan</th><td class="text-break">PT PawCeria Indonesia</td></tr><tr><th scope="row">Nama merek dan website</th><td class="text-break">PawCeria</td></tr><tr><th scope="row">Jenis usaha</th><td class="text-break">Petcare (perawatan hewan peliharaan)</td></tr><tr><th scope="row">Tahun berdiri</th><td class="text-break">2021</td></tr><tr><th scope="row">Kantor pusat</th><td class="text-break">Bandung, Jawa Barat</td></tr><tr><th scope="row">Hewan yang dilayani</th><td class="text-break">Kucing dan anjing</td></tr><tr><th scope="row">Jam operasional</th><td class="text-break">Setiap hari, 09.00-17.00 WIB</td></tr><tr><th scope="row">Email</th><td class="text-break">halo@pawceria.example.com</td></tr></tbody></table></aside><aside class="kotak"><h2 class="h5">Informasi lain</h2><div id="lainnya"></div></aside></div></div>
+</div>
+</main>
+<footer><small id="footerText"></small></footer>
+<script src="assets/js/config.js"></script>
+<script src="assets/js/common.js"></script>
+<script src="assets/js/data.js"></script>
+<script src="assets/js/detail.js"></script>
+<script src="assets/js/navbar.js"></script>
+</body>
+</html>

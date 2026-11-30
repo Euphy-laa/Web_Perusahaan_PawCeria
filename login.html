@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Login - PawCeria | PT PawCeria Indonesia</title>
+  <link href="assets/vendor/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/css/style.css" rel="stylesheet">
+  <script src="assets/js/tema.js"></script>
+</head>
+<body class="d-flex flex-column min-vh-100 h-login">
+<header class="atas">
+  <div class="container d-flex justify-content-between align-items-center gap-2">
+    <a class="merek" href="index.html"><svg class="paw" viewBox="0 0 32 32" aria-hidden="true"><ellipse cx="16" cy="22" rx="8" ry="7"/><circle cx="6" cy="13" r="3.6"/><circle cx="12" cy="7" r="3.8"/><circle cx="20" cy="7" r="3.8"/><circle cx="26" cy="13" r="3.6"/></svg>PawCeria</a>
+    <div class="d-flex gap-2 align-items-center">
+      <button type="button" class="btn btn-garis btn-sm" id="btnTema" aria-label="Ubah tema">Gelap</button>
+      <div class="d-flex gap-2" id="navAkun"><a class="btn btn-garis btn-sm" href="login.html">Login</a><a class="btn btn-utama btn-sm" href="register.html">Daftar</a></div>
+    </div>
+  </div>
+</header>
+<main class="flex-grow-1">
+<div class="container py-4">
+  <div class="kotak p-0 overflow-hidden kartu-akun mx-auto"><div class="row g-0">
+  <div class="col-md-5 sisi"><span class="gelembung">Hmm... Mimi periksa dulu, ya!</span><img class="maskot sedang" src="assets/maskot/maskot-periksa.svg" alt="Mimi memeriksa dengan kaca pembesar"></div>
+  <div class="col-md-7 p-4 p-lg-5"><h1 class="h3">Login</h1><div id="pesan" role="alert"></div>
+    <form id="formLogin" novalidate><div class="mb-3"><label class="form-label" for="username">Username</label><input class="form-control" id="username" type="text" autocomplete="username"></div><div class="mb-3"><label class="form-label" for="password">Password</label><input class="form-control" id="password" type="password" autocomplete="current-password"></div><div class="form-check mb-3"><input class="form-check-input" type="checkbox" id="lihatPassword"><label class="form-check-label" for="lihatPassword">Tampilkan password</label></div><button class="btn btn-utama w-100" type="submit">Masuk</button></form>
+    <p class="text-center small mt-3 mb-0">Belum punya akun? <a href="register.html">Daftar di sini</a><br>Akun demo: <b>admin</b> / <b>admin123</b></p></div>
+</div></div>
+</div>
+</main>
+<footer><small id="footerText"></small></footer>
+<script src="assets/js/config.js"></script>
+<script src="assets/js/common.js"></script>
+<script src="assets/js/auth.js"></script>
+<script src="assets/js/login.js"></script>
+<script src="assets/js/navbar.js"></script>
+</body>
+</html>

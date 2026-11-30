@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Layanan - PawCeria | PT PawCeria Indonesia</title>
+  <link href="assets/vendor/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/css/style.css" rel="stylesheet">
+  <script src="assets/js/tema.js"></script>
+</head>
+<body class="d-flex flex-column min-vh-100 h-booking">
+<header class="atas">
+  <div class="container d-flex justify-content-between align-items-center gap-2">
+    <a class="merek" href="index.html"><svg class="paw" viewBox="0 0 32 32" aria-hidden="true"><ellipse cx="16" cy="22" rx="8" ry="7"/><circle cx="6" cy="13" r="3.6"/><circle cx="12" cy="7" r="3.8"/><circle cx="20" cy="7" r="3.8"/><circle cx="26" cy="13" r="3.6"/></svg>PawCeria</a>
+    <div class="d-flex gap-2 align-items-center">
+      <button type="button" class="btn btn-garis btn-sm" id="btnTema" aria-label="Ubah tema">Gelap</button>
+      <div class="d-flex gap-2" id="navAkun"><button type="button" class="btn btn-utama btn-sm" id="btnLogout">Logout</button></div>
+    </div>
+  </div>
+</header>
+<nav class="tab-anggota" aria-label="Menu anggota"><div class="container"><a href="menu.html">Menu</a><a href="hewan.html">Hewan Saya</a><a href="kesehatan.html">Kesehatan</a><a href="booking.html" class="aktif" aria-current="page">Layanan</a><a href="toko.html">Toko</a><a href="chat.html">Chat</a><a href="riwayat.html">Riwayat</a><a href="pengaturan.html">Pengaturan</a></div></nav>
+<main class="flex-grow-1">
+<div class="container py-4">
+  <section class="spanduk">
+    <div><span class="gelembung">Kita cek satu per satu, ya!</span><h1 class="text-break">Pesan Layanan</h1><p class="mb-0">Klinik hewan, grooming, dan pet hotel.</p></div>
+    <img class="maskot kecil" src="assets/maskot/maskot-cek.svg" alt="Mimi mencentang daftar pesanan">
+  </section>
+  <ol class="langkah"><li>1. Isi pilihan</li><li>2. Periksa</li><li>3. Selesai</li></ol>
+  <div class="kotak kotak-sempit mx-auto"><div id="pesan" role="alert"></div><form id="formBooking" novalidate><div class="alert alert-info" id="belumAdaHewan" hidden>Anda belum menambahkan hewan. <a href="hewan.html">Tambah hewan dahulu</a>.</div><div class="mb-3"><label class="form-label" for="hewan">Hewan</label><select class="form-select" id="hewan"></select></div><div class="mb-3"><label class="form-label" for="layanan">Layanan</label><select class="form-select" id="layanan"></select></div><div class="row"><div class="col-sm-6"><div class="mb-3"><label class="form-label" for="tanggal">Tanggal</label><input class="form-control" id="tanggal" type="date" ></div></div><div class="col-sm-6"><div class="mb-3"><label class="form-label" for="jam">Jam (WIB)</label><select class="form-select" id="jam"></select></div></div></div><div id="kolomMalam"><div class="mb-3"><label class="form-label" for="malam">Lama menginap (malam)</label><input class="form-control" id="malam" type="number" min="1" max="30" value="1"></div></div><div class="form-check mb-3" id="kolomJemput"><input class="form-check-input" type="checkbox" id="jemput"><label class="form-check-label" for="jemput">Antar jemput (+Rp30.000)</label></div><div class="perkiraan" aria-live="polite"><span>Perkiraan biaya</span><strong id="perkiraan">-</strong></div><p class="small">Belum termasuk obat atau tindakan tambahan. Biaya tambahan dijelaskan dahulu.</p><button class="btn btn-utama w-100" type="submit">Periksa Pesanan</button></form><div id="konfirmasi" hidden><h2 class="h5">Apakah pilihan Anda sudah benar?</h2><table class="table"><tbody id="ringkasan"></tbody></table><div class="d-flex flex-wrap gap-2"><button type="button" class="btn btn-utama" id="btnBenar">Ya, Sudah Benar</button><button type="button" class="btn btn-garis" id="btnUbah">Ubah Lagi</button></div></div><div id="selesai" class="text-center" hidden><div class="paw-besar"><svg class="paw" viewBox="0 0 32 32" aria-hidden="true"><ellipse cx="16" cy="22" rx="8" ry="7"/><circle cx="6" cy="13" r="3.6"/><circle cx="12" cy="7" r="3.8"/><circle cx="20" cy="7" r="3.8"/><circle cx="26" cy="13" r="3.6"/></svg></div><h2 class="h4">Jadwal tersimpan!</h2><p>Ini simulasi tugas. Jadwal tersimpan di browser Anda.</p><a class="btn btn-utama" href="riwayat.html?jenis=Layanan">Lihat Riwayat</a> <a class="btn btn-garis" href="booking.html">Pesan Lagi</a></div></div>
+</div>
+</main>
+<footer><small id="footerText"></small></footer>
+<script src="assets/js/config.js"></script>
+<script src="assets/js/common.js"></script>
+<script src="assets/js/auth.js"></script>
+<script src="assets/js/wajib-login.js"></script>
+<script src="assets/js/booking.js"></script>
+</body>
+</html>

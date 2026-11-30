@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Toko - PawCeria | PT PawCeria Indonesia</title>
+  <link href="assets/vendor/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/css/style.css" rel="stylesheet">
+  <script src="assets/js/tema.js"></script>
+</head>
+<body class="d-flex flex-column min-vh-100 h-toko">
+<header class="atas">
+  <div class="container d-flex justify-content-between align-items-center gap-2">
+    <a class="merek" href="index.html"><svg class="paw" viewBox="0 0 32 32" aria-hidden="true"><ellipse cx="16" cy="22" rx="8" ry="7"/><circle cx="6" cy="13" r="3.6"/><circle cx="12" cy="7" r="3.8"/><circle cx="20" cy="7" r="3.8"/><circle cx="26" cy="13" r="3.6"/></svg>PawCeria</a>
+    <div class="d-flex gap-2 align-items-center">
+      <button type="button" class="btn btn-garis btn-sm" id="btnTema" aria-label="Ubah tema">Gelap</button>
+      <div class="d-flex gap-2" id="navAkun"><button type="button" class="btn btn-utama btn-sm" id="btnLogout">Logout</button></div>
+    </div>
+  </div>
+</header>
+<nav class="tab-anggota" aria-label="Menu anggota"><div class="container"><a href="menu.html">Menu</a><a href="hewan.html">Hewan Saya</a><a href="kesehatan.html">Kesehatan</a><a href="booking.html">Layanan</a><a href="toko.html" class="aktif" aria-current="page">Toko</a><a href="chat.html">Chat</a><a href="riwayat.html">Riwayat</a><a href="pengaturan.html">Pengaturan</a></div></nav>
+<main class="flex-grow-1">
+<div class="container py-4">
+  <section class="spanduk">
+    <div><span class="gelembung">Belanja untuk si kesayangan!</span><h1 class="text-break">Toko PawCeria</h1><p class="mb-0">Pakan, camilan, vitamin, dan perlengkapan hewan.</p></div>
+    <img class="maskot kecil" src="assets/maskot/maskot-koin.svg" alt="Mimi menabung koin">
+  </section>
+  <div class="row g-3 mt-1"><div class="col-lg-8"><label class="visually-hidden" for="cari">Cari produk</label><div class="row g-2"><div class="col-sm-8"><input type="search" class="form-control" id="cari" placeholder="Cari produk"></div><div class="col-sm-4"><select class="form-select" id="untuk" aria-label="Jenis hewan"><option value="">Semua hewan</option><option value="Kucing">Untuk kucing</option><option value="Anjing">Untuk anjing</option></select></div></div><div class="d-flex flex-wrap gap-2 my-3" id="filter"></div><p class="small" id="jumlah" aria-live="polite"></p><div class="row g-3" id="daftarProduk"></div></div><div class="col-lg-4"><div class="kotak keranjang" id="keranjang"><h2 class="h5">Keranjang (<span id="jumlahKeranjang">0</span>)</h2><p class="small fw-bold" id="info" aria-live="polite"></p><div id="pesan" role="alert"></div><div id="bagianKeranjang"><div id="isiKeranjang"></div><div class="perkiraan"><span>Subtotal</span><strong id="subtotal">Rp0</strong></div><button type="button" class="btn btn-utama w-100" id="btnLanjut">Lanjut ke Pemesanan</button></div><form id="formPesan" novalidate><div class="mb-3"><label class="form-label" for="metode">Cara menerima</label><select class="form-select" id="metode"><option value="">Pilih cara menerima</option><option value="ambil">Ambil di toko</option><option value="kirim">Kirim ke alamat (+Rp15.000, simulasi)</option></select></div><div id="kolomAlamat" hidden><div class="mb-3"><label class="form-label" for="alamat">Alamat lengkap</label><textarea class="form-control" id="alamat" rows="3" maxlength="200"></textarea></div></div><p class="small mb-1">Pembayaran: <strong id="bayar"></strong>. Website ini tidak meminta data pembayaran.</p><div class="perkiraan"><span>Total</span><strong id="totalPesan"></strong></div><button class="btn btn-utama w-100 mb-2" type="submit">Periksa Pesanan</button><button type="button" class="btn btn-garis w-100" id="btnKembali">Kembali ke Keranjang</button></form><div id="konfirmasi" hidden><h3 class="h6">Apakah pesanan Anda sudah benar?</h3><table class="table small"><tbody id="ringkasan"></tbody></table><div class="d-flex flex-wrap gap-2"><button type="button" class="btn btn-utama" id="btnBenar">Ya, Sudah Benar</button><button type="button" class="btn btn-garis" id="btnUbah">Ubah Lagi</button></div></div><div id="selesai" class="text-center" hidden><h3 class="h5">Pesanan dicatat!</h3><p class="small">Ini simulasi tugas, tidak ada barang yang dikirim.</p><a class="btn btn-utama btn-sm" href="riwayat.html?jenis=Belanja">Lihat Riwayat</a> <button type="button" class="btn btn-garis btn-sm" id="btnBelanja">Belanja Lagi</button></div></div></div></div>
+  <a class="btn btn-utama lompat-keranjang" href="#keranjang">Lihat Keranjang</a>
+</div>
+</main>
+<footer><small id="footerText"></small></footer>
+<script src="assets/js/config.js"></script>
+<script src="assets/js/common.js"></script>
+<script src="assets/js/auth.js"></script>
+<script src="assets/js/wajib-login.js"></script>
+<script src="assets/js/produk.js"></script>
+<script src="assets/js/toko.js"></script>
+</body>
+</html>
