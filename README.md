@@ -37,4 +37,5 @@ SS AN DISINI ADALAH FOTO YANG TERPOTONG, JIKA INGIN SS LENGKAP (WEBNYA) DI FOLDE
 <img width="1175" height="833" alt="image" src="https://github.com/user-attachments/assets/53fa9211-1f62-4e58-9462-72b81d9f94c7" />
 
 #SS TEST POSTMAN
+<img width="1433" height="813" alt="Screenshot 2026-11-30 180342" src="https://github.com/user-attachments/assets/8641be82-97a0-499a-8091-74c3542d5582" />
 
